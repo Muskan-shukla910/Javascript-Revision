@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selector</title>
+    <style>
+        .red{
+            color: #fff;
+            background-color: red;
+
+        }
+        /* child selector */
+        .red >h1{
+            padding: 50px;
+            box-sizing: border-box;
+        }
+        /* decendent selector
+         */
+        .pink p{
+            background-color: pink;
+        }
+
+        /* universal selector */
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        /* pseudo selector */
+        a:visited{
+            color: yellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="red">
+        <!-- Child selctor -->
+        <h1>I am div</h1>
+
+    </div>
+    <div class="pink">
+        I am di
+        <article>
+            <p>I am inside another div</p>
+        </article>
+    </div>
+    <a href="https://www.google.com"> Go to google</a>
+    
+</body>
+</html>
